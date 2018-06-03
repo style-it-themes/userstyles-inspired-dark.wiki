@@ -1,4 +1,4 @@
-Sections: [User Script](#stylus) | [Stylish](#stylish) ([automatic](#automatic-installation-from-userstylesorg) or [manual](#manual-installation) installation - [Firefox](#firefox) & [webkit browsers](#chrome-and-modern-opera))
+Sections: [Stylus](#stylus) | [Stylish](#stylish) ([automatic](#automatic-installation-from-userstylesorg) or [manual](#manual-installation) installation - [Firefox](#firefox) & [webkit browsers](#chrome-and-modern-opera))
 
 # Stylus
 
