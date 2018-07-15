@@ -1,4 +1,4 @@
-Sections: [Stylus](#stylus) | [Freestyler](#freestyler) | [automatic installation](#automatic-installation) | [manual installation](#manual-installation)
+Sections: [Stylus](#stylus) | [automatic installation](#automatic-installation) | [manual installation](#manual-installation)
 
 # Stylus
 
@@ -13,22 +13,12 @@ At this time it is only available for Chrome:
 * [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 * [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/)
 
-# Freestyler
-
-For this method of applying the **Userstyles Inspired Dark** style, you will first need the Freestyler browser extension/addon. It is available for:
-
-* [Firefox](https://freestyler.ws/download.php?browser=firefox)
-* [Opera](https://addons.opera.com/en/extensions/details/freestyler/)
-* [Safari](https://freestyler.ws/download.php?browser=safari)
-
-The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the <kbd>S</kbd> button and searching for `Userstyles Inspired Dark`. Manual installation is also possible, as described below.
-
 # Automatic installation.
 Both these methods support automatic updates.
 
 Go to https://userstyles.org/styles/160223/ to find the Userstyles Inspired Dark style.
 
-Or [direct install via UserCSS](https://cdn.rawgit.com/style-it-themes/userstyles-inspired-dark/master/userstyles-inspired-dark.user.css) Stylus/Freestyler users only.
+Or [direct install via UserCSS](https://cdn.rawgit.com/style-it-themes/userstyles-inspired-dark/master/userstyles-inspired-dark.user.css) Stylus users only.
 
 ### Install or Update
 
